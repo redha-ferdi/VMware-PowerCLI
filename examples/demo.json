@@ -1,0 +1,17 @@
+{
+  "now": "2026-01-15T12:00:00",
+  "datastores": [
+    {"name":"demo-ds-01","capacityGB":4000,"freeGB":1500},
+    {"name":"demo-ds-02","capacityGB":2000,"freeGB":300},
+    {"name":"demo-ds-03","capacityGB":1000,"freeGB":80}
+  ],
+  "snapshots": [
+    {"vmName":"demo-app-01","name":"before-patch","created":"2026-01-14T12:00:00","sizeGB":7},
+    {"vmName":"demo-db-01","name":"old-test","created":"2026-01-09T12:00:00","sizeGB":19}
+  ],
+  "hosts": [
+    {"ConnectionState":"Connected","PowerState":"PoweredOn","CpuTotalMhz":64000,"CpuUsageMhz":24000,"MemoryTotalGB":256,"MemoryUsageGB":120},
+    {"ConnectionState":"Connected","PowerState":"PoweredOn","CpuTotalMhz":64000,"CpuUsageMhz":22000,"MemoryTotalGB":256,"MemoryUsageGB":110},
+    {"ConnectionState":"Connected","PowerState":"PoweredOn","CpuTotalMhz":64000,"CpuUsageMhz":25000,"MemoryTotalGB":256,"MemoryUsageGB":130}
+  ]
+}
