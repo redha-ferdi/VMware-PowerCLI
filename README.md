@@ -51,9 +51,15 @@ Les rapports sont générés sous `reports/`. Ce dossier est exclu de Git car le
 
 Les 12 assertions hors ligne et le workflow GitHub Actions sont fournis. PowerShell n'était pas disponible dans l'environnement de création : seule la cohérence des données de démonstration et de l'archive a été vérifiée localement. Les assertions restent à exécuter. Aucun vCenter de test n'a été utilisé pour la création de ce dépôt ; valider en laboratoire avant usage opérationnel. Les seuils de démonstration sont fictifs et modifiables.
 
-**Redha Ferdi — Infrastructure & Operations / IT Architecture / Cybersecurity**
 
 ## Interface de démonstration
 
 [Ouvrir le tableau de bord](dashboard/index.html) en local après téléchargement du dépôt (double-clic sur le fichier HTML). Aucun serveur, compte, dépendance externe ni accès réseau requis. Les indicateurs utilisent les exemples existants ; les résultats ne représentent pas un système réel.
 
+<!-- pinkred:signature:start -->
+Projet personnel de démonstration technique, développé dans le cadre de ma veille technologique et de ma démarche d'amélioration continue. Les scénarios sont documentés et validés dans un environnement de laboratoire contrôlé.
+
+La validation porte exclusivement sur les scénarios explicitement testés ; les limites, prérequis et éléments non testés restent indiqués dans la documentation.
+
+**Redha Ferdi | pinkred**
+<!-- pinkred:signature:end -->
